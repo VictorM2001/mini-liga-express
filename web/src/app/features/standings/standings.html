@@ -1,0 +1,28 @@
+<div class="standings-container">
+  <h2>Clasificación</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Pos</th>
+        <th>Equipo</th>
+        <th>Jugados</th>
+        <th>GF</th>
+        <th>GC</th>
+        <th>Dif</th>
+        <th>Puntos</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let s of standings">
+        <td>{{ s.position }}</td>
+        <td>{{ s.name }}</td>
+        <td>{{ s.played }}</td>
+        <td>{{ s.goals_for }}</td>
+        <td>{{ s.goals_against }}</td>
+        <td>{{ s.goal_diff }}</td>
+        <td>{{ s.points }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
