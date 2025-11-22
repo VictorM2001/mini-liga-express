@@ -1,0 +1,29 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Clasificación</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-list *ngIf="!loading && standings.length">
+    <ion-item *ngFor="let team of standings; let i = index">
+      <ion-label>
+        <h2>{{ i + 1 }}. {{ team.name }}</h2>
+        <p>
+          Puntos: {{ team.points }} |
+          PJ: {{ team.played }} |
+          GF: {{ team.goals_for }} |
+          GC: {{ team.goals_against }}
+        </p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+
+  <ion-item *ngIf="!loading && !standings.length">
+    <ion-label>No hay equipos registrados.</ion-label>
+  </ion-item>
+
+  <ion-item *ngIf="loading">
+    <ion-label>Cargando clasificación...</ion-label>
+  </ion-item>
+</ion-content>

@@ -1,0 +1,23 @@
+<div class="teams-container">
+  <h2>Equipos</h2>
+
+  <form (ngSubmit)="addTeam()" [formGroup]="form" class="team-form">
+    <input formControlName="name" placeholder="Nombre del equipo" />
+    <button type="submit">Agregar</button>
+  </form>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let t of teams">
+        <td>{{ t.id }}</td>
+        <td>{{ t.name }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

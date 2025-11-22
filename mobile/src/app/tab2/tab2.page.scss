@@ -1,0 +1,46 @@
+:host {
+  ion-content {
+    --background: var(--ion-color-light);
+  }
+
+  form {
+    margin: 20px;
+    background: #111111;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+
+  ion-item {
+    --background: transparent;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    --highlight-color-focused: var(--ion-color-primary);
+  }
+
+  ion-input {
+    border: 1px solid var(--ion-color-medium);
+    border-radius: 8px;
+  }
+
+  ion-button {
+    margin-top: 16px;
+    border-radius: 10px;
+    font-weight: 600;
+    height: 45px;
+  }
+
+  .no-matches {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 1.1rem;
+    color: var(--ion-color-medium);
+  }
+
+  .success-message {
+    color: var(--ion-color-success);
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 600;
+  }
+}

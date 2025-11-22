@@ -1,0 +1,76 @@
+/* === Layout general === */
+:host {
+  display: block;
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  color: #2d3748;
+}
+
+/* === Header principal === */
+header {
+  background-color: #007bff;
+  color: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  .navBar {
+    margin-top: 0.75rem;
+
+    a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1rem;
+      padding: 0.4rem 0.8rem;
+      border-radius: 6px;
+      transition: background-color 0.2s, color 0.2s;
+
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.15);
+        color: #fff;
+      }
+
+      &.active {
+        background-color: rgba(255, 255, 255, 0.25);
+        color: #fff;
+      }
+    }
+  }
+}
+
+/* === Contenedor principal === */
+main {
+  padding: 2rem 1rem;
+}
+
+/* === Adaptabilidad === */
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    .navBar {
+      margin-top: 0;
+
+      a {
+        margin-left: 1rem;
+      }
+    }
+  }
+
+  main {
+    padding: 3rem;
+  }
+}
