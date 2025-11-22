@@ -1,0 +1,29 @@
+:host {
+  ion-content {
+    --background: var(--ion-color-light);
+  }
+
+  ion-list {
+    margin: 16px;
+    border-radius: 16px;
+  }
+
+  ion-label h2 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--ion-color-dark);
+  }
+
+  ion-label p {
+    font-size: 0.9rem;
+    color: var(--ion-color-medium);
+    margin-top: 2px;
+  }
+
+  ion-item.loading,
+  ion-item.empty {
+    text-align: center;
+    color: var(--ion-color-medium);
+    font-style: italic;
+  }
+}

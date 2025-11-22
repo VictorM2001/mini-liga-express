@@ -1,0 +1,36 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Reportar Resultado</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div *ngIf="loading">
+    <ion-label>Cargando partido...</ion-label>
+  </div>
+
+  <div *ngIf="!loading && !matchId">
+    <ion-label>Selecciona un partido desde la lista.</ion-label>
+  </div>
+
+  <!-- Mostrar formulario solo si el partido sigue pendiente -->
+  <form *ngIf="!loading && match && match.home_score === null && match.away_score === null" (ngSubmit)="submitResult()">
+    <ion-item>
+      <ion-input placeholder="Goles Local" type="number" [(ngModel)]="home_score" name="home_score"></ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-input placeholder="Goles Visitante" type="number" [(ngModel)]="away_score" name="away_score"></ion-input>
+    </ion-item>
+
+    <ion-button expand="block" type="submit" [disabled]="submitting">Guardar</ion-button>
+  </form>
+
+  <!-- Mostrar resultado si ya fue reportado -->
+  <div *ngIf="!loading && match && match.home_score !== null && match.away_score !== null">
+    <ion-label>
+      <h2>Este partido ya fue reportado.</h2>
+      <p>{{ match.home_team?.name }} {{ match.home_score }} - {{ match.away_score }} {{ match.away_team?.name }}</p>
+    </ion-label>
+  </div>
+</ion-content>

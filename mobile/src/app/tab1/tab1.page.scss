@@ -1,0 +1,47 @@
+:host {
+  ion-content {
+    --background: var(--ion-color-light);
+  }
+
+  ion-card {
+    margin: 12px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+
+    &:hover {
+      transform: scale(1.02);
+    }
+
+    ion-card-header {
+      background: var(--ion-color-primary);
+      color: #fff;
+      border-top-left-radius: 16px;
+      border-top-right-radius: 16px;
+      padding: 10px 16px;
+    }
+
+    ion-card-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    ion-card-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 16px;
+      font-size: 0.95rem;
+      color: var(--ion-color-medium);
+    }
+
+    .status {
+      font-weight: 600;
+      color: var(--ion-color-success);
+    }
+
+    .pending {
+      color: var(--ion-color-warning);
+    }
+  }
+}
